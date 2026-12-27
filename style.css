@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(52, 6, 6);
+    background-color: rgb(115, 9, 9);
     font-family: Arial, sans-serif;
     margin: 0;
 }
@@ -9,7 +9,9 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-left: 20px;
+    padding: 15px 30px;
+    position: relative;
+    z-index: 10;
 }
 
 .logo_container {
@@ -42,7 +44,7 @@ ul {
 nav a {
     text-decoration: none;
     font-size: 15px;
-    color: white;
+    color: rgb(255, 255, 255);
 }
 
 
@@ -52,15 +54,13 @@ nav a {
     align-items: center;
     gap: 0px;
     margin: 40px 50px;
-    height: 70vh;
+    min-height: 70vh;
 }
 
 
 .container_item_one {
     width: 100%;
-    /* text-align: left; */
-    /* margin-left:0; */
-    transform:translateY(-80px)
+    transform: translateY(-90px);
 }
 
 .container_item_one h3 {
@@ -81,6 +81,7 @@ nav a {
 .buttons input{
     padding:10px 20px;
     border-radius:20px;
+    border: none;
 }
 
 .b1{
@@ -94,9 +95,9 @@ nav a {
 
 
 }
-.cim{
+/* .cim{
     background-color: rgb(52, 6, 6);
-}
+} */
 
 .container_item_two {
     width: 100%;
