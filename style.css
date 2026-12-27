@@ -60,7 +60,7 @@ nav a {
 
 .container_item_one {
     width: 100%;
-    transform: translateY(-10px);
+    transform: translateY(-100px);
 }
 
 .container_item_one h3 {
